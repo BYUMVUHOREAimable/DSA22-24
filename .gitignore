@@ -1,0 +1,4 @@
+.vscode/
+
+# Install extensions
+code --install-extension ms-vscode.cpptools
